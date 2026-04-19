@@ -1,0 +1,10 @@
+- name: Test my module
+  hosts: localhost
+  connection: local
+  gather_facts: no
+
+  tasks:
+    - name: Create file via custom module
+      my_own_module:
+        path: /tmp/test.txt
+        content: "Hello from playbook"

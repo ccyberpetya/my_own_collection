@@ -1,0 +1,5 @@
+#SPDX-License-Identifier: MIT-0
+---
+# defaults file for roles/my_role
+my_file_path: /tmp/default.txt
+my_file_content: "default content"
